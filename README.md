@@ -81,3 +81,7 @@ como texto, la imagen pasó a instalar con `npm ci` y a correr sin privilegios, 
 se agregaron pruebas y CI. El repo se llamaba `PracticaDockerComposeMicroserv`.
 
 Licencia MIT.
+
+## Licencia
+
+MIT. Ver [LICENSE](LICENSE).
